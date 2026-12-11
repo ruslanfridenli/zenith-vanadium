@@ -1,6 +1,6 @@
-# Zenith Vanadium — Markov Muse
+# zenith vanadium — markov muse
 
-A Markov-chain text generator running real Python in the browser via Pyodide. Dual EN/DE corpora, adjustable creativity, n-gram model.
+a markov-chain text generator running real python in the browser via pyodide. dual en/de corpora, adjustable creativity, n-gram model.
 
 <div align="center">
 
@@ -8,13 +8,13 @@ A Markov-chain text generator running real Python in the browser via Pyodide. Du
 ![stack](https://img.shields.io/badge/stack-html%2Fcss%2Fjs%20%2B%20python%20(pyodide)-orange)
 ![pages](https://img.shields.io/badge/github%20pages-live-brightgreen)
 
-**[Live Demo](https://ruslanfridenli.github.io/zenith-vanadium/)** · **[Deutsch ↓](#-deutsch)**
+**[live demo](https://ruslanfridenli.github.io/zenith-vanadium/)** · **[deutsch ↓](#-deutsch)**
 
 </div>
 
 ---
 
-## Screenshots
+## screenshots
 
 ![desktop-main.png](docs/screenshots/desktop-main.png)
 
@@ -22,16 +22,16 @@ A Markov-chain text generator running real Python in the browser via Pyodide. Du
 
 ![mobile-main.png](docs/screenshots/mobile-main.png)
 
-## Features
+## features
 
-- Real Python Markov chain via Pyodide WebAssembly
-- Trigram model with temperature control
-- English and German built-in corpora
-- Word count readout
-- Fully client-side generation
-- English/German interface
+- real python markov chain via pyodide webassembly
+- trigram model with temperature control
+- english and german built-in corpora
+- word count readout
+- fully client-side generation
+- english/german interface
 
-## Local development
+## local development
 
 ```bash
 git clone https://github.com/ruslanfridenli/zenith-vanadium.git
@@ -40,26 +40,26 @@ cd zenith-vanadium
 npx serve .
 ```
 
-No build step, no dependencies — pure static site.
+no build step, no dependencies — pure static site.
 
 ---
 
-## 🇩🇪 Deutsch
+## 🇩🇪 deutsch
 
-### Zenith Vanadium — Markov Muse
+### zenith vanadium — markov muse
 
-Ein Markov-Ketten-Textgenerator mit echtem Python im Browser via Pyodide. Zweisprachige Korpora (EN/DE), einstellbare Kreativität, N-Gramm-Modell.
+ein markov-ketten-textgenerator mit echtem python im browser via pyodide. zweisprachige korpora (en/de), einstellbare kreativität, n-gramm-modell.
 
-### Funktionen
+### funktionen
 
-- Echte Python-Markov-Kette via Pyodide WebAssembly
-- Trigramm-Modell mit Temperaturregelung
-- Englischer und deutscher Korpus
-- Wortzählung
-- Vollständig clientseitige Generierung
-- Englische/deutsche Oberfläche
+- echte python-markov-kette via pyodide webassembly
+- trigramm-modell mit temperaturregelung
+- englischer und deutscher korpus
+- wortzählung
+- vollständig clientseitige generierung
+- englische/deutsche oberfläche
 
-### Lokale Entwicklung
+### lokale entwicklung
 
 ```bash
 git clone https://github.com/ruslanfridenli/zenith-vanadium.git
@@ -67,18 +67,14 @@ cd zenith-vanadium
 npx serve .
 ```
 
-Reine statische Seite — kein Build-Schritt, keine Abhängigkeiten.
+reine statische seite — kein build-schritt, keine abhängigkeiten.
 
 ---
 
-## ☕ Support / Unterstützen
+## ☕ support / unterstützen
 
-Wenn dir diese Website beim Lernen hilft, würde mir eine Spende sehr viel bedeuten und dabei helfen, sie weiterzuentwickeln. Alternativ kannst du das Projekt mit einem Stern im github repo unterstützen. Vielen Dank!
-
-- Solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
-- Ethereum: `0x9c4fE1B2e9a1A9c22312c8296BB088Ca0e8F1B4e`
-- Bitcoin: `bc1p2jltk9ya9kyzv35d8kxn7mmg9jqkx66cqtgzqwe75zlr4v9jk4hsv468q7`
+- solana: `zQpgZ6nGigww7vYpz3Qqxb1BT44kqS567vFaLTeHagS`
 
 ---
 
-Made with care. Feedback welcome via issues.
+made with care. feedback welcome via issues.
